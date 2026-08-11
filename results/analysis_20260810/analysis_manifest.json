@@ -1,0 +1,86 @@
+{
+  "design_manifest": "configs/design_manifest.md",
+  "design_manifest_sha256": "361a794bba6ab40ecbea2f845cf7f0894a73d987f9e764c854e0642f471ef0e4",
+  "analysis_script_sha256": "1cf5357bc7453653a02ea05be44134ce8119407d84a47de49e0d540d5675a5a0",
+  "source_sha256": {
+    "configs/design_manifest.md": "361a794bba6ab40ecbea2f845cf7f0894a73d987f9e764c854e0642f471ef0e4",
+    "pyproject.toml": "4524b355cbdfddbe5ba366efb7c65bb034a18d9ee327c919120b62b77350ba28",
+    "scripts/analyze_results.py": "1cf5357bc7453653a02ea05be44134ce8119407d84a47de49e0d540d5675a5a0",
+    "scripts/run_boundary_stress.sh": "09979d33bd8e7ea0a018030338c125d93a8535a423267179c2dde2a6d2297a89",
+    "scripts/run_confirmatory.sh": "ec9e33516d7c84747e2cd10744fafa42c0c9c1f7089afbe37a7299f91613114f",
+    "scripts/run_misspec_stress.sh": "6c90c460e7884b3202bfc6601a9940374c09b54950885658e53f62a59e7eb5fb",
+    "scripts/run_null_stress.sh": "a6af640a5dda65d99588a07847b81bef8bd27566abf0a356dfd96abe2f6f81fd",
+    "scripts/run_rank_stress.sh": "6234257d66aba442d318bc06f639cecbbe130630ec4aba21c70ff9df33401d46",
+    "scripts/run_simulation.py": "04142a2a3a9ca63557ba3b77e0925da720272f72810c543a45b93724268d39f0",
+    "src/sparsemed/__init__.py": "167910d31b8de4aba1b9aebf728c1419fc7f99c3e2fc18979bbe151a7963a710",
+    "src/sparsemed/core.py": "b7f22fab5776064e308edb0d64306f0095145f5e367361bb771c3a7e12a8c8db"
+  },
+  "recorded_source_snapshot_sha256": {
+    "scripts/analyze_results.py": "934decd99a7f45e5446bf9bdd1f20c55fe4bad13063399d6ede00b1f4d090989",
+    "src/sparsemed/core.py": "482b5613ce25566d2e7fed748fd1a2616df047df021a6ad98786e9127d313d38"
+  },
+  "input_sha256": {
+    "confirmatory": {
+      "raw.csv": "7a2e35ef582ae632056a89a036638b90b773974f5b8973fc784966c2406f5121",
+      "summary.csv": "f2732e973df7efb32756c7a1ef16a1178cbf81f564ad08b7dd6dac6c074d590e",
+      "metadata.json": "7ee7c65bd5a59c33f48c1d7554330dbe9984165120ac96c6897268c82681cf91"
+    },
+    "null_stress": {
+      "raw.csv": "32294cb68dcb6da66f0e1c25d6f25248993781937bcfdb084f542e21a50ab1e1",
+      "summary.csv": "6c47528c4bae0c8a62d297ecd1071b1f6ebd7277140912668451a00d8d7cbe41",
+      "metadata.json": "7503bba4d351dac4568bb53a1f2073dc3f83adbc02f8e74a8af23f261382fe60"
+    },
+    "boundary_stress": {
+      "raw.csv": "71b23823b048707f70c928bee751180acd907a459a46b0f92e02431db37b1432",
+      "summary.csv": "75245618927afb49b73f719592975eaa3f1709dc3853957a75cbe519b4395fac",
+      "metadata.json": "d54db6cf1b188e79f8c66737ca4d9ee58ee530466bc194d76c068e71454ba8eb"
+    },
+    "rank_stress": {
+      "raw.csv": "5ef20cf984ccb8bcfd80597fd8cc740a629cf85cf6ac445b3d8384549cfce4b3",
+      "summary.csv": "9aae3f23a33b3edc416733880c19145f15f027e075b4f9fc0a70c5940f003007",
+      "metadata.json": "456bd65a0ed937de96a181305e4435355eb58ad17d639ff12c4bc5e758b02308"
+    },
+    "misspec_stress": {
+      "raw.csv": "eab65d77a5097ff8ce930d4f22f4d6bdf1c871e6dd7a2abc3ab8354bbfb1abad",
+      "summary.csv": "397e27ec874e9aac852ac263d5097d0e5d0eaad927cb14c04f12e6ef7bffa07c",
+      "metadata.json": "13a74cf81885fd551cf62f387e833af463a6eba485dad483e7a96a94424a607d"
+    }
+  },
+  "validated_task_counts": {
+    "confirmatory": 2700,
+    "null_stress": 2400,
+    "boundary_stress": 1800,
+    "rank_stress": 600,
+    "misspec_stress": 1200
+  },
+  "validated_raw_row_counts": {
+    "confirmatory": 64800,
+    "null_stress": 48000,
+    "boundary_stress": 43200,
+    "rank_stress": 31200,
+    "misspec_stress": 24000
+  },
+  "primary_intervals": {
+    "oracle_positions": "hc",
+    "oracle_positions_matched_folds": "combined_row_hc",
+    "naive_ase": "dyad",
+    "nath_eiv_plugin": "dyad",
+    "vertex_rotate_iv": "joint_row"
+  },
+  "software_versions": {
+    "python": "3.9.6 (default, Aug  8 2025, 19:06:38) \n[Clang 17.0.0 (clang-1700.3.19.1)]",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4"
+  },
+  "metric_conventions": {
+    "point_metrics": "conditional on successful finite point estimate",
+    "conditional_coverage": "coverage among successful finite intervals",
+    "unconditional_set_coverage": "includes full-line fail-closed sets",
+    "failure_rate": "unconditional fraction of prespecified replications",
+    "binomial_uncertainty": "two-sided 95% Wilson score interval",
+    "paired_common_success": "paired point, coverage, length, win-rate, and null-discordance metrics use only replications where both compared procedures succeed; their denominator is common_success_replications",
+    "paired_failure_difference": "unconditional over all matched replications"
+  }
+}

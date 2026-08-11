@@ -1,0 +1,36 @@
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Estimand & Degree & Method and registered interval & Bias $\mid$ procedure success & RMSE $\mid$ procedure success & Coverage $\mid$ success & Failure rate & Set coverage (failure $=\mathbb R$) & Mean length $\mid$ success & Success \\
+\midrule
+Direct & $2\log n$ (boundary) & Oracle positions (row-HC interval) & -0.002 & 0.044 & 0.950 [0.919, 0.969] & 0.000 [0.000, 0.013] & 0.950 [0.919, 0.969] & 0.168 & 300/300 \\
+Direct & $2\log n$ (boundary) & Matched 3-fold oracle (combined row-HC interval) & -0.002 & 0.044 & 0.957 [0.927, 0.975] & 0.000 [0.000, 0.013] & 0.957 [0.927, 0.975] & 0.169 & 300/300 \\
+Direct & $2\log n$ (boundary) & Naive ASE (dyad-adjusted interval) & 0.091 & 0.125 & 0.783 [0.733, 0.826] & 0.000 [0.000, 0.013] & 0.783 [0.733, 0.826] & 0.335 & 300/300 \\
+Direct & $2\log n$ (boundary) & Analytic EIV ASE (dyad-adjusted interval) & 0.057 & 0.105 & 0.910 [0.872, 0.937] & 0.000 [0.000, 0.013] & 0.910 [0.872, 0.937] & 0.350 & 300/300 \\
+Direct & $2\log n$ (boundary) & Anchored repeated-proxy IV (joint-row Wald interval) & -- & -- & -- [--, --] & 1.000 [0.987, 1.000] & 1.000 [0.987, 1.000] & -- & 0/300 \\
+Direct & $\sqrt{n}$ & Oracle positions (row-HC interval) & 0.001 & 0.042 & 0.957 [0.927, 0.975] & 0.000 [0.000, 0.013] & 0.957 [0.927, 0.975] & 0.168 & 300/300 \\
+Direct & $\sqrt{n}$ & Matched 3-fold oracle (combined row-HC interval) & 0.001 & 0.042 & 0.960 [0.931, 0.977] & 0.000 [0.000, 0.013] & 0.960 [0.931, 0.977] & 0.169 & 300/300 \\
+Direct & $\sqrt{n}$ & Naive ASE (dyad-adjusted interval) & 0.037 & 0.073 & 0.897 [0.857, 0.926] & 0.000 [0.000, 0.013] & 0.897 [0.857, 0.926] & 0.234 & 300/300 \\
+Direct & $\sqrt{n}$ & Analytic EIV ASE (dyad-adjusted interval) & 0.017 & 0.065 & 0.933 [0.899, 0.956] & 0.000 [0.000, 0.013] & 0.933 [0.899, 0.956] & 0.238 & 300/300 \\
+Direct & $\sqrt{n}$ & Anchored repeated-proxy IV (joint-row Wald interval) & 0.002 & 0.077 & 0.946 [0.915, 0.967] & 0.003 [0.001, 0.019] & 0.947 [0.915, 0.967] & 0.305 & 299/300 \\
+Direct & $(\log n)^2$ & Oracle positions (row-HC interval) & -0.004 & 0.045 & 0.937 [0.903, 0.959] & 0.000 [0.000, 0.013] & 0.937 [0.903, 0.959] & 0.168 & 300/300 \\
+Direct & $(\log n)^2$ & Matched 3-fold oracle (combined row-HC interval) & -0.003 & 0.045 & 0.943 [0.911, 0.964] & 0.000 [0.000, 0.013] & 0.943 [0.911, 0.964] & 0.168 & 300/300 \\
+Direct & $(\log n)^2$ & Naive ASE (dyad-adjusted interval) & 0.021 & 0.062 & 0.927 [0.891, 0.951] & 0.000 [0.000, 0.013] & 0.927 [0.891, 0.951] & 0.216 & 300/300 \\
+Direct & $(\log n)^2$ & Analytic EIV ASE (dyad-adjusted interval) & 0.005 & 0.059 & 0.937 [0.903, 0.959] & 0.000 [0.000, 0.013] & 0.937 [0.903, 0.959] & 0.219 & 300/300 \\
+Direct & $(\log n)^2$ & Anchored repeated-proxy IV (joint-row Wald interval) & -0.000 & 0.070 & 0.930 [0.895, 0.954] & 0.000 [0.000, 0.013] & 0.930 [0.895, 0.954] & 0.256 & 300/300 \\
+Indirect & $2\log n$ (boundary) & Oracle positions (row-HC interval) & -0.010 & 0.126 & 0.960 [0.931, 0.977] & 0.000 [0.000, 0.013] & 0.960 [0.931, 0.977] & 0.501 & 300/300 \\
+Indirect & $2\log n$ (boundary) & Matched 3-fold oracle (combined row-HC interval) & -0.010 & 0.127 & 0.960 [0.931, 0.977] & 0.000 [0.000, 0.013] & 0.960 [0.931, 0.977] & 0.503 & 300/300 \\
+Indirect & $2\log n$ (boundary) & Naive ASE (dyad-adjusted interval) & -0.104 & 0.143 & 0.837 [0.791, 0.874] & 0.000 [0.000, 0.013] & 0.837 [0.791, 0.874] & 0.409 & 300/300 \\
+Indirect & $2\log n$ (boundary) & Analytic EIV ASE (dyad-adjusted interval) & -0.070 & 0.140 & 0.937 [0.903, 0.959] & 0.000 [0.000, 0.013] & 0.937 [0.903, 0.959] & 0.507 & 300/300 \\
+Indirect & $2\log n$ (boundary) & Anchored repeated-proxy IV (joint-row Wald interval) & -- & -- & -- [--, --] & 1.000 [0.987, 1.000] & 1.000 [0.987, 1.000] & -- & 0/300 \\
+Indirect & $\sqrt{n}$ & Oracle positions (row-HC interval) & 0.004 & 0.131 & 0.933 [0.899, 0.956] & 0.000 [0.000, 0.013] & 0.933 [0.899, 0.956] & 0.503 & 300/300 \\
+Indirect & $\sqrt{n}$ & Matched 3-fold oracle (combined row-HC interval) & 0.004 & 0.132 & 0.923 [0.888, 0.948] & 0.000 [0.000, 0.013] & 0.923 [0.888, 0.948] & 0.504 & 300/300 \\
+Indirect & $\sqrt{n}$ & Naive ASE (dyad-adjusted interval) & -0.033 & 0.125 & 0.943 [0.911, 0.964] & 0.000 [0.000, 0.013] & 0.943 [0.911, 0.964] & 0.476 & 300/300 \\
+Indirect & $\sqrt{n}$ & Analytic EIV ASE (dyad-adjusted interval) & -0.012 & 0.133 & 0.947 [0.915, 0.967] & 0.000 [0.000, 0.013] & 0.947 [0.915, 0.967] & 0.520 & 300/300 \\
+Indirect & $\sqrt{n}$ & Anchored repeated-proxy IV (joint-row Wald interval) & 0.003 & 0.147 & 0.946 [0.915, 0.967] & 0.003 [0.001, 0.019] & 0.947 [0.915, 0.967] & 0.564 & 299/300 \\
+Indirect & $(\log n)^2$ & Oracle positions (row-HC interval) & 0.010 & 0.132 & 0.937 [0.903, 0.959] & 0.000 [0.000, 0.013] & 0.937 [0.903, 0.959] & 0.502 & 300/300 \\
+Indirect & $(\log n)^2$ & Matched 3-fold oracle (combined row-HC interval) & 0.010 & 0.132 & 0.943 [0.911, 0.964] & 0.000 [0.000, 0.013] & 0.943 [0.911, 0.964] & 0.503 & 300/300 \\
+Indirect & $(\log n)^2$ & Naive ASE (dyad-adjusted interval) & -0.015 & 0.125 & 0.953 [0.923, 0.972] & 0.000 [0.000, 0.013] & 0.953 [0.923, 0.972] & 0.483 & 300/300 \\
+Indirect & $(\log n)^2$ & Analytic EIV ASE (dyad-adjusted interval) & 0.001 & 0.133 & 0.970 [0.944, 0.984] & 0.000 [0.000, 0.013] & 0.970 [0.944, 0.984] & 0.516 & 300/300 \\
+Indirect & $(\log n)^2$ & Anchored repeated-proxy IV (joint-row Wald interval) & 0.007 & 0.142 & 0.940 [0.907, 0.962] & 0.000 [0.000, 0.013] & 0.940 [0.907, 0.962] & 0.539 & 300/300 \\
+\bottomrule
+\end{tabular}

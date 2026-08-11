@@ -1,0 +1,36 @@
+{
+  "arguments": {
+    "n": "800,1600",
+    "degree_regimes": "log2",
+    "scenarios": "nonlinear_outcome,omitted_confounder",
+    "fit_ranks": "2",
+    "replications": 300,
+    "seed": 20260810,
+    "jobs": 6,
+    "oracle_omega": false,
+    "output_dir": "results/misspec_stress_20260810"
+  },
+  "task_count": 1200,
+  "row_count": 24000,
+  "wall_seconds": 1034.388316875,
+  "seconds_per_task": 0.8619902640625001,
+  "numpy_version": "1.26.4",
+  "pandas_version": "2.3.3",
+  "scipy_version": "1.13.1",
+  "matplotlib_version": "3.9.4",
+  "python_version": "3.9.6 (default, Aug  8 2025, 19:06:38) \n[Clang 17.0.0 (clang-1700.3.19.1)]",
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "source_sha256": {
+    "pyproject.toml": "4524b355cbdfddbe5ba366efb7c65bb034a18d9ee327c919120b62b77350ba28",
+    "configs/design_manifest.md": "361a794bba6ab40ecbea2f845cf7f0894a73d987f9e764c854e0642f471ef0e4",
+    "src/sparsemed/__init__.py": "167910d31b8de4aba1b9aebf728c1419fc7f99c3e2fc18979bbe151a7963a710",
+    "src/sparsemed/core.py": "482b5613ce25566d2e7fed748fd1a2616df047df021a6ad98786e9127d313d38",
+    "scripts/run_simulation.py": "04142a2a3a9ca63557ba3b77e0925da720272f72810c543a45b93724268d39f0",
+    "scripts/analyze_results.py": "934decd99a7f45e5446bf9bdd1f20c55fe4bad13063399d6ede00b1f4d090989",
+    "scripts/run_confirmatory.sh": "ec9e33516d7c84747e2cd10744fafa42c0c9c1f7089afbe37a7299f91613114f",
+    "scripts/run_null_stress.sh": "a6af640a5dda65d99588a07847b81bef8bd27566abf0a356dfd96abe2f6f81fd",
+    "scripts/run_boundary_stress.sh": "09979d33bd8e7ea0a018030338c125d93a8535a423267179c2dde2a6d2297a89",
+    "scripts/run_rank_stress.sh": "6234257d66aba442d318bc06f639cecbbe130630ec4aba21c70ff9df33401d46",
+    "scripts/run_misspec_stress.sh": "6c90c460e7884b3202bfc6601a9940374c09b54950885658e53f62a59e7eb5fb"
+  }
+}

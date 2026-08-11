@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or its synthetic results, please cite the associated paper and archived release."
+title: "Code and synthetic data for Debiased Causal Mediation with Sparse Networks via Repeated Spectral Proxies"
+version: 1.0.0
+date-released: 2026-08-11
+authors:
+  - family-names: Kendiukhov
+    given-names: Ihor
+    affiliation: "Institute of Medical Genetics and Applied Genomics, University of Tübingen"
+repository-code: "https://github.com/Kendiukhov/sparse-network-mediation"
